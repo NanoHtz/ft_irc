@@ -1,0 +1,20 @@
+# Compiled objects
+objects/
+*.o
+
+# Binary
+ircserv
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+
+# Subject and internal information for the team
+docs/ft_irc.pdf
+docs/ft_irc.md
